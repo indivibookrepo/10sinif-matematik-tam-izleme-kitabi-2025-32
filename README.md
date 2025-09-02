@@ -1,0 +1,1 @@
+# 10sinif-matematik-tam-izleme-kitabi-2025-32
